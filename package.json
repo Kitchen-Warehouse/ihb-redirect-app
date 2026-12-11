@@ -10,7 +10,7 @@
     "gen-redirects": "node scripts/gen-redirect-map.mjs"
   },
   "dependencies": {
-    "csv-parse": "^6.1.0",
+    "csv-parse": "^7.0.2",
     "next": "16.0.10",
     "react": "19.2.1",
     "react-dom": "19.2.1"
