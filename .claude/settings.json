@@ -1,0 +1,17 @@
+{
+  "extraKnownMarketplaces": {
+    "kwh-pantry": {
+      "source": {
+        "source": "github",
+        "repo": "Kitchen-Warehouse/kwh-pantry"
+      },
+      "autoUpdate": true
+    }
+  },
+  "enabledPlugins": {
+    "kwh-guardrails@kwh-pantry": true,
+    "kwh@kwh-pantry": true,
+    "kwh-delivery@kwh-pantry": true,
+    "kwh-security@kwh-pantry": true
+  }
+}
