@@ -49,7 +49,8 @@ Never guess a command, and never report a change as built or tested when no comm
 
 ## Rules
 
-- AU English. Dates as DD/MM/YYYY. Currency in AUD.
+- AU English. Dates people read as DD/MM/YYYY. A date that a program reads keeps the
+  format it expects, such as YYYY-MM-DD. Currency in AUD.
 - Sales and GP figures are ex-GST; label them "(ex-GST)".
 - No personal data (PII) in code, logs, tests, fixtures, prompts or commits.
 - Never print or commit secrets. `.env` files and key files stay out of the repo.
